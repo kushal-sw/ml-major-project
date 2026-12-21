@@ -1,0 +1,59 @@
+{
+  "paper": {
+    "title": "Phishing awareness workshop",
+    "source": "",
+    "pages": [
+      {
+        "page": "1",
+        "text": "We investigated whether a short workshop improved phishing identification. We administered an identification quiz to 80 employees before and after training."
+      },
+      {
+        "page": "2",
+        "text": "The mean quiz score rose from 61% to 78%. We did not measure clicks on real phishing emails."
+      },
+      {
+        "page": "3",
+        "text": "References\nR. Rao. Workshop Evaluation in the Workplace. Demonstration citation."
+      }
+    ]
+  },
+  "claims": [
+    {
+      "kind": "Research question",
+      "claim": "The study asked whether a short workshop improved phishing identification.",
+      "quote": "We investigated whether a short workshop improved phishing identification.",
+      "page": "1"
+    },
+    {
+      "kind": "Method",
+      "claim": "80 employees took a quiz before and after training.",
+      "quote": "We administered an identification quiz to 80 employees before and after training.",
+      "page": "1"
+    },
+    {
+      "kind": "Finding",
+      "claim": "Mean quiz scores increased from 61% to 78%.",
+      "quote": "The mean quiz score rose from 61% to 78%.",
+      "page": "2"
+    },
+    {
+      "kind": "Finding",
+      "claim": "Employees clicked fewer real phishing emails.",
+      "quote": "The mean quiz score rose from 61% to 78%.",
+      "page": "2"
+    },
+    {
+      "kind": "Finding",
+      "claim": "Mean quiz scores reached 90%.",
+      "quote": "The mean quiz score rose from 61% to 90%.",
+      "page": "2"
+    }
+  ],
+  "references": [
+    {
+      "title": "Workshop Evaluation in the Workplace",
+      "authors": "R. Rao",
+      "doi": null
+    }
+  ]
+}
