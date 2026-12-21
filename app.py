@@ -341,7 +341,12 @@ def load_env():
 if __name__ == "__main__":
     load_env()
     port = int(os.environ.get("PAPERPULSE_PORT", "8765"))
-    with ThreadingHTTPServer(("127.0.0.1", port), Handler) as server:
+    ThreadingHTTPServer.allow_reuse_address = True
+    try:
+        server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+    except OSError:
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    with server:
         print(f"Open http://127.0.0.1:{server.server_port}", flush=True)
         try:
             server.serve_forever()
